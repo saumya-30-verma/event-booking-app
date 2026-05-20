@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  allowedDevOrigins: ['172.16.2.3'],
+
+  images: {
+    domains: ["images.unsplash.com"],
+  },
 };
 
 export default nextConfig;
