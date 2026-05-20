@@ -1,36 +1,140 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🎟️ Event Booking App
 
-## Getting Started
+A modern and responsive Event Booking App built using **Next.js** and **React** that allows users to explore events, search events, view event details, and book their favorite events easily.
 
-First, run the development server:
+---
+
+# 🚀 Features
+
+* 🔍 Search events by title
+* 📅 View detailed event information
+* 🎟️ Book events instantly
+* 💾 Store bookings using Local Storage
+* 📱 Fully responsive design
+* ⚡ Fast performance with Next.js
+* 🧭 Simple and clean navigation
+* 🗂️ Dedicated bookings page
+
+---
+
+# 🛠️ Tech Stack
+
+* **Next.js**
+* **React.js**
+* **JavaScript**
+* **CSS**
+* **Context API**
+* **Local Storage**
+
+---
+
+# 📂 Project Structure
+
+```bash
+src/
+│
+├── app/
+│   ├── bookings/
+│   ├── events/
+│   ├── components/
+│   ├── Context/
+│   └── layout.js
+│
+├── public/
+└── styles/
+```
+
+---
+
+# ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/event-booking-app.git
+```
+
+Move into the project directory:
+
+```bash
+cd event-booking-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open in browser:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+# 🧠 Learning Outcomes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project helped in understanding:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* React component structure
+* State management using Context API
+* Routing in Next.js
+* Dynamic rendering
+* Local storage handling
+* Responsive UI development
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# 🔮 Future Improvements
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* User authentication
+* Payment gateway integration
+* Backend database support
+* Event categories and filters
+* Email confirmations
+* Admin dashboard
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Commit your changes
+5. Push to your branch
+6. Open a Pull Request
+
+---
+
+# 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+# 👨‍💻 Author
+
+**Saumya Verma**
+
+* Frontend Developer
+* Passionate about React & Next.js
+
+---
+
+# ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub.
+
+
